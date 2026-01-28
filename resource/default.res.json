@@ -1,0 +1,444 @@
+{
+	"groups": [
+		{
+			"keys": "dressupwho_mobile_sheet",
+			"name": "loading_mobile"
+		},
+		{
+			"keys": "dressupwho_desktop_sheet",
+			"name": "loading_desktop"
+		},
+		{
+			"keys": "start_desktop_sheet,sound_bg,fx_click,startbg_png,fx_drink,fx_eat,fx_fail,fx_pass,fx_sleep,sound_game",
+			"name": "start_desktop"
+		},
+		{
+			"keys": "start_mobile_sheet,sound_bg,startbg_png,fx_click,fx_drink,fx_eat,fx_fail,fx_pass,fx_sleep,sound_game",
+			"name": "start_mobile"
+		},
+		{
+			"keys": "transition_mobile_sheet",
+			"name": "transition_mobile"
+		},
+		{
+			"keys": "transition_desktop_sheet",
+			"name": "transition_desktop"
+		},
+		{
+			"keys": "select_mobile_sheet",
+			"name": "select_mobile"
+		},
+		{
+			"keys": "select_desktop_sheet",
+			"name": "select_desktop"
+		},
+		{
+			"keys": "r1_mobile_sheet,r1wp_mobile_sheet,r2_mobile_sheet,r2wp_mobile_sheet,r3_mobile_sheet,r3wp_mobile_sheet,dressbg_png,dress_mobile_sheet",
+			"name": "dress_mobile"
+		},
+		{
+			"keys": "r3wp_desktop_sheet,r3_desktop_sheet,r2wp_desktop_sheet,r2_desktop_sheet,r1wp_desktop_sheet,r1_desktop_sheet,dressbg_png,dress_desktop_sheet",
+			"name": "dress_desktop"
+		},
+		{
+			"keys": "show_mobile_sheet,bg3_png,bg2_png,bg1_png,logoFB_mobile_png,bg4_png,thumbBorder_mobile_png,elsa-s-snapchat-challenge_jpg,fidget-spinner-hero_jpg",
+			"name": "show_mobile"
+		},
+		{
+			"keys": "show_desktop_sheet,bg1_png,bg2_png,bg3_png,logoFB_desktop_png,bg4_png,thumbBorder_desktop_png,fidget-spinner-hero_jpg,elsa-s-snapchat-challenge_jpg",
+			"name": "show_desktop"
+		},
+		{
+			"keys": "unlockbg_png,unlock_mobile_sheet",
+			"name": "unlock_mobile"
+		},
+		{
+			"keys": "unlockbg_png,unlock_desktop_sheet",
+			"name": "unlock_desktop"
+		},
+		{
+			"keys": "choose_mobile_sheet",
+			"name": "choose_mobile"
+		},
+		{
+			"keys": "choose_desktop_sheet",
+			"name": "choose_desktop"
+		},
+		{
+			"keys": "peepbg1_png,peepbg2_png,gameelsa_mobile_sheet,gamejack_mobile_sheet,chair_png,light1_png,light2_2_png,light1_2_png,light1_json,light2_json,light2_png,game_mobile_sheet,story_mobile_sheet",
+			"name": "game_mobile"
+		},
+		{
+			"keys": "peepbg2_png,peepbg1_png,light1_2_png,light2_2_png,light1_json,light1_png,light2_json,light2_png,gameelsa_desktop_sheet,gamejack_desktop_sheet,chair_png,game_desktop_sheet,story_desktop_sheet",
+			"name": "game_desktop"
+		}
+	],
+	"resources": [
+		{
+			"url": "assets/dressupwho_mobile.json",
+			"type": "sheet",
+			"name": "dressupwho_mobile_sheet",
+			"subkeys": "btnPlay,light,lightMask,logo,pbar1,pbar2,title1,title2,title3,title4"
+		},
+		{
+			"url": "assets/dressupwho_desktop.json",
+			"type": "sheet",
+			"name": "dressupwho_desktop_sheet",
+			"subkeys": "btnPlay,light,lightMask,logo,pbar1,pbar2,title1,title2,title3,title4"
+		},
+		{
+			"url": "assets/start_desktop.json",
+			"type": "sheet",
+			"name": "start_desktop_sheet",
+			"subkeys": "btnMore,btnPlay,musicS1,musicS2,musicS3,musicbg,title,txt1,txt2,viewContent"
+		},
+		{
+			"url": "assets/start_mobile.json",
+			"type": "sheet",
+			"name": "start_mobile_sheet",
+			"subkeys": "btnMore,btnPlay,musicS1,musicS2,musicS3,musicbg,title,txt1,txt2,viewContent"
+		},
+		{
+			"url": "sounds/sound_bg.mp3",
+			"type": "sound",
+			"name": "sound_bg"
+		},
+		{
+			"url": "assets/transition_desktop.json",
+			"type": "sheet",
+			"name": "transition_desktop_sheet",
+			"subkeys": "bg,btnMore,btnNext,miniTitle,p1_1,p1_2,p2_1,p2_2,p3_1,p3_2,p4_1,p4_2,title"
+		},
+		{
+			"url": "assets/transition_mobile.json",
+			"type": "sheet",
+			"name": "transition_mobile_sheet",
+			"subkeys": "bg,btnMore,btnNext,miniTitle,p1_1,p1_2,p2_1,p2_2,p3_1,p3_2,p4_1,p4_2,title"
+		},
+		{
+			"url": "assets/select_desktop.json",
+			"type": "sheet",
+			"name": "select_desktop_sheet",
+			"subkeys": "btnMore,btnNext,name1,name2,name3"
+		},
+		{
+			"url": "assets/select_mobile.json",
+			"type": "sheet",
+			"name": "select_mobile_sheet",
+			"subkeys": "btnMore,btnNext,name1,name2,name3"
+		},
+		{
+			"url": "assets/r3wp_desktop.json",
+			"type": "sheet",
+			"name": "r3wp_desktop_sheet",
+			"subkeys": "bottom1,bottom2,bottom3,bottom4,dress1,dress2,dress3,dress4,jacket1,jacket2,jacket3,jacket4,shoes1,shoes2,shoes3,shoes4,top1,top2,top3,top4"
+		},
+		{
+			"url": "assets/r3_desktop.json",
+			"type": "sheet",
+			"name": "r3_desktop_sheet",
+			"subkeys": "body,bottom0001,bottom0002,bottom0003,bottom0004,bottom0005,dress0001,dress0002,dress0003,dress0004,jacket0001,jacket0002,jacket0003,jacket0004,shoes0001,shoes0002,shoes0003,shoes0004,top0001,top0002,top0003,top0004,top0005"
+		},
+		{
+			"url": "assets/r3wp_mobile.json",
+			"type": "sheet",
+			"name": "r3wp_mobile_sheet",
+			"subkeys": "bottom1,bottom2,bottom3,bottom4,dress1,dress2,dress3,dress4,jacket1,jacket2,jacket3,jacket4,shoes1,shoes2,shoes3,shoes4,top1,top2,top3,top4"
+		},
+		{
+			"url": "assets/r3_mobile.json",
+			"type": "sheet",
+			"name": "r3_mobile_sheet",
+			"subkeys": "body,bottom0001,bottom0002,bottom0003,bottom0004,bottom0005,dress0001,dress0002,dress0003,dress0004,jacket0001,jacket0002,jacket0003,jacket0004,shoes0001,shoes0002,shoes0003,shoes0004,top0001,top0002,top0003,top0004,top0005"
+		},
+		{
+			"url": "assets/r2wp_desktop.json",
+			"type": "sheet",
+			"name": "r2wp_desktop_sheet",
+			"subkeys": "bottom1,bottom2,bottom3,bottom4,dress1,dress2,dress3,dress4,jacket1,jacket2,jacket3,jacket4,shoes1,shoes2,shoes3,shoes4,top1,top2,top3,top4"
+		},
+		{
+			"url": "assets/r2wp_mobile.json",
+			"type": "sheet",
+			"name": "r2wp_mobile_sheet",
+			"subkeys": "bottom1,bottom2,bottom3,bottom4,dress1,dress2,dress3,dress4,jacket1,jacket2,jacket3,jacket4,shoes1,shoes2,shoes3,shoes4,top1,top2,top3,top4"
+		},
+		{
+			"url": "assets/r1_desktop.json",
+			"type": "sheet",
+			"name": "r1_desktop_sheet",
+			"subkeys": "body,bottom0001,bottom0002,bottom0003,bottom0004,bottom0005,dress0001,dress0002,dress0003,dress0004,hair,jacket0001,jacket0002,jacket0003,jacket0004,shoes0001,shoes0002,shoes0003,shoes0004,top0001,top0002,top0003,top0004,top0005"
+		},
+		{
+			"url": "assets/r1_mobile.json",
+			"type": "sheet",
+			"name": "r1_mobile_sheet",
+			"subkeys": "body,bottom0001,bottom0002,bottom0003,bottom0004,bottom0005,dress0001,dress0002,dress0003,dress0004,hair,jacket0001,jacket0002,jacket0003,jacket0004,shoes0001,shoes0002,shoes0003,shoes0004,top0001,top0002,top0003,top0004,top0005"
+		},
+		{
+			"url": "assets/r1wp_desktop.json",
+			"type": "sheet",
+			"name": "r1wp_desktop_sheet",
+			"subkeys": "bottom1,bottom2,bottom3,bottom4,dress1,dress2,dress3,dress4,jacket1,jacket2,jacket3,jacket4,shoes1,shoes2,shoes3,shoes4,top1,top2,top3,top4"
+		},
+		{
+			"url": "assets/r1wp_mobile.json",
+			"type": "sheet",
+			"name": "r1wp_mobile_sheet",
+			"subkeys": "bottom1,bottom2,bottom3,bottom4,dress1,dress2,dress3,dress4,jacket1,jacket2,jacket3,jacket4,shoes1,shoes2,shoes3,shoes4,top1,top2,top3,top4"
+		},
+		{
+			"url": "assets/r2_desktop.json",
+			"type": "sheet",
+			"name": "r2_desktop_sheet",
+			"subkeys": "body,bottom0001,bottom0002,bottom0003,bottom0004,bottom0005,dress0001,dress0002,dress0003,dress0004,head,jacket0001,jacket0002,jacket0003,jacket0004,jacket_mask,shoes0001,shoes0002,shoes0003,shoes0004,top0001,top0002,top0003,top0004,top0005"
+		},
+		{
+			"url": "assets/r2_mobile.json",
+			"type": "sheet",
+			"name": "r2_mobile_sheet",
+			"subkeys": "body,bottom0001,bottom0002,bottom0003,bottom0004,bottom0005,dress0001,dress0002,dress0003,dress0004,head,jacket0001,jacket0002,jacket0003,jacket0004,jacket_mask,shoes0001,shoes0002,shoes0003,shoes0004,top0001,top0002,top0003,top0004,top0005"
+		},
+		{
+			"url": "assets/show_desktop.json",
+			"type": "sheet",
+			"name": "show_desktop_sheet",
+			"subkeys": "btnMore,btnReplay,btnSave,nextgame"
+		},
+		{
+			"url": "assets/show_mobile.json",
+			"type": "sheet",
+			"name": "show_mobile_sheet",
+			"subkeys": "btnMore,btnReplay,btnSave,nextgame"
+		},
+		{
+			"url": "assets/bg1.png",
+			"type": "image",
+			"name": "bg1_png"
+		},
+		{
+			"url": "assets/bg2.png",
+			"type": "image",
+			"name": "bg2_png"
+		},
+		{
+			"url": "assets/bg3.png",
+			"type": "image",
+			"name": "bg3_png"
+		},
+		{
+			"url": "assets/startbg.png",
+			"type": "image",
+			"name": "startbg_png"
+		},
+		{
+			"url": "assets/story_desktop.json",
+			"type": "sheet",
+			"name": "story_desktop_sheet",
+			"subkeys": "p1,p2,p3,p4,txt"
+		},
+		{
+			"url": "assets/story_mobile.json",
+			"type": "sheet",
+			"name": "story_mobile_sheet",
+			"subkeys": "p1,p2,p3,p4,txt"
+		},
+		{
+			"url": "sounds/fx_click.mp3",
+			"type": "sound",
+			"name": "fx_click"
+		},
+		{
+			"url": "dressupwho/logoFB_desktop.png",
+			"type": "image",
+			"name": "logoFB_desktop_png"
+		},
+		{
+			"url": "dressupwho/logoFB_mobile.png",
+			"type": "image",
+			"name": "logoFB_mobile_png"
+		},
+		{
+			"url": "assets/unlockbg.png",
+			"type": "image",
+			"name": "unlockbg_png"
+		},
+		{
+			"url": "assets/unlock_mobile.json",
+			"type": "sheet",
+			"name": "unlock_mobile_sheet",
+			"subkeys": "Circle,btnHint,btnMore,btnNext,darkLayer,emptyCircle,hand,handTop,numbers,pressCircle,switcher,txt_enterpasscode,txt_hint,txt_sorry,txt_tryagain,txt_yes,unlockbg"
+		},
+		{
+			"url": "assets/unlock_desktop.json",
+			"type": "sheet",
+			"name": "unlock_desktop_sheet",
+			"subkeys": "Circle,btnHint,btnMore,btnNext,darkLayer,emptyCircle,hand,handTop,numbers,pressCircle,switcher,txt_enterpasscode,txt_hint,txt_sorry,txt_tryagain,txt_yes,unlockbg"
+		},
+		{
+			"url": "assets/dressbg.png",
+			"type": "image",
+			"name": "dressbg_png"
+		},
+		{
+			"url": "assets/dress_mobile.json",
+			"type": "sheet",
+			"name": "dress_mobile_sheet",
+			"subkeys": "btnMore,btnReset,btnShow,hand,jacketbg,role1,role2,role3,roleBg,shoesbg,topbg,wpbg"
+		},
+		{
+			"url": "assets/dress_desktop.json",
+			"type": "sheet",
+			"name": "dress_desktop_sheet",
+			"subkeys": "btnMore,btnReset,btnShow,hand,jacketbg,role1,role2,role3,roleBg,shoesbg,topbg,wpbg"
+		},
+		{
+			"url": "assets/choose_desktop.json",
+			"type": "sheet",
+			"name": "choose_desktop_sheet",
+			"subkeys": "bg,btnMore,btnNext,p1,p2,p3,p4,sign,txt"
+		},
+		{
+			"url": "assets/choose_mobile.json",
+			"type": "sheet",
+			"name": "choose_mobile_sheet",
+			"subkeys": "bg,btnMore,btnNext,p1,p2,p3,p4,sign,txt"
+		},
+		{
+			"url": "assets/bg4.png",
+			"type": "image",
+			"name": "bg4_png"
+		},
+		{
+			"url": "assets/peepbg1.png",
+			"type": "image",
+			"name": "peepbg1_png"
+		},
+		{
+			"url": "assets/peepbg2.png",
+			"type": "image",
+			"name": "peepbg2_png"
+		},
+		{
+			"url": "assets/light1.json",
+			"type": "json",
+			"name": "light1_json"
+		},
+		{
+			"url": "assets/light1.png",
+			"type": "image",
+			"name": "light1_png"
+		},
+		{
+			"url": "assets/light2.json",
+			"type": "json",
+			"name": "light2_json"
+		},
+		{
+			"url": "assets/light2.png",
+			"type": "image",
+			"name": "light2_png"
+		},
+		{
+			"url": "assets/light1_2.png",
+			"type": "image",
+			"name": "light1_2_png"
+		},
+		{
+			"url": "assets/light2_2.png",
+			"type": "image",
+			"name": "light2_2_png"
+		},
+		{
+			"url": "assets/gameelsa_desktop.json",
+			"type": "sheet",
+			"name": "gameelsa_desktop_sheet",
+			"subkeys": "angry1,angry2,angry3,body,elsaNoramlHead,elsaNormalHand,em1,em2,em3,fire,normalHand1,peakHand2,peekHand1,peekHead1,peekHead2"
+		},
+		{
+			"url": "assets/gameelsa_mobile.json",
+			"type": "sheet",
+			"name": "gameelsa_mobile_sheet",
+			"subkeys": "angry1,angry2,angry3,body,elsaNoramlHead,elsaNormalHand,em1,em2,em3,fire,normalHand1,peakHand2,peekHand1,peekHead1,peekHead2"
+		},
+		{
+			"url": "assets/gamejack_desktop.json",
+			"type": "sheet",
+			"name": "gamejack_desktop_sheet",
+			"subkeys": "AngryBody,AngrySign,Jnormal1,SleepHand,angryFire,body1,body2,body3,cornAndHand,drinkHand,drinkHand2,drinkHead1,drinkHead2,drinkMouth1,eatCornHand,eatHead12,eatMouth1,eatMouth2,jackShakedSign,jackTalkHand,jackTalkHead,shakedbody,sleepBubble,sleepHead"
+		},
+		{
+			"url": "assets/gamejack_mobile.json",
+			"type": "sheet",
+			"name": "gamejack_mobile_sheet",
+			"subkeys": "AngryBody,AngrySign,Jnormal1,SleepHand,angryFire,body1,body2,body3,cornAndHand,drinkHand,drinkHand2,drinkHead1,drinkHead2,drinkMouth1,eatCornHand,eatHead12,eatMouth1,eatMouth2,jackShakedSign,jackTalkHand,jackTalkHead,shakedbody,sleepBubble,sleepHead"
+		},
+		{
+			"url": "assets/chair.png",
+			"type": "image",
+			"name": "chair_png"
+		},
+		{
+			"url": "assets/game_desktop.json",
+			"type": "sheet",
+			"name": "game_desktop_sheet",
+			"subkeys": "alert,btnMore,btnNext,hand,n_bg,n_drink,n_eat,n_sleep,pbar,pbg,phone,pmask,txt,txt_oops,txt_press,txt_youdidit"
+		},
+		{
+			"url": "assets/game_mobile.json",
+			"type": "sheet",
+			"name": "game_mobile_sheet",
+			"subkeys": "alert,btnMore,btnNext,hand,n_bg,n_drink,n_eat,n_sleep,pbar,pbg,phone,pmask,txt,txt_oops,txt_press,txt_youdidit"
+		},
+		{
+			"url": "sounds/fx_drink.mp3",
+			"type": "sound",
+			"name": "fx_drink"
+		},
+		{
+			"url": "sounds/fx_eat.mp3",
+			"type": "sound",
+			"name": "fx_eat"
+		},
+		{
+			"url": "sounds/fx_fail.mp3",
+			"type": "sound",
+			"name": "fx_fail"
+		},
+		{
+			"url": "sounds/fx_pass.mp3",
+			"type": "sound",
+			"name": "fx_pass"
+		},
+		{
+			"url": "sounds/fx_sleep.mp3",
+			"type": "sound",
+			"name": "fx_sleep"
+		},
+		{
+			"url": "sounds/sound_game.mp3",
+			"type": "sound",
+			"name": "sound_game"
+		},
+		{
+			"url": "dressupwho/elsa-s-snapchat-challenge.jpg",
+			"type": "image",
+			"name": "elsa-s-snapchat-challenge_jpg"
+		},
+		{
+			"url": "dressupwho/fidget-spinner-hero.jpg",
+			"type": "image",
+			"name": "fidget-spinner-hero_jpg"
+		},
+		{
+			"url": "dressupwho/thumbBorder_mobile.png",
+			"type": "image",
+			"name": "thumbBorder_mobile_png"
+		},
+		{
+			"url": "dressupwho/thumbBorder_desktop.png",
+			"type": "image",
+			"name": "thumbBorder_desktop_png"
+		}
+	]
+}

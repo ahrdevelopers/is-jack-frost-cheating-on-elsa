@@ -1,0 +1,14 @@
+{"file":"transition_desktop.png","frames":{
+"bg":{"x":1,"y":1,"w":1208,"h":784,"offX":0,"offY":0,"sourceW":1208,"sourceH":784},
+"btnMore":{"x":1348,"y":977,"w":175,"h":175,"offX":0,"offY":0,"sourceW":175,"sourceH":175},
+"btnNext":{"x":867,"y":787,"w":175,"h":175,"offX":0,"offY":0,"sourceW":175,"sourceH":175},
+"miniTitle":{"x":867,"y":977,"w":479,"h":182,"offX":0,"offY":0,"sourceW":479,"sourceH":182},
+"p1_1":{"x":626,"y":787,"w":239,"h":374,"offX":0,"offY":0,"sourceW":239,"sourceH":374},
+"p1_2":{"x":385,"y":787,"w":239,"h":374,"offX":0,"offY":0,"sourceW":239,"sourceH":374},
+"p2_1":{"x":1642,"y":622,"w":269,"h":353,"offX":0,"offY":0,"sourceW":269,"sourceH":353},
+"p2_2":{"x":1642,"y":267,"w":269,"h":353,"offX":0,"offY":0,"sourceW":269,"sourceH":353},
+"p3_1":{"x":1211,"y":267,"w":429,"h":230,"offX":0,"offY":0,"sourceW":429,"sourceH":230},
+"p3_2":{"x":1211,"y":499,"w":429,"h":230,"offX":0,"offY":0,"sourceW":429,"sourceH":230},
+"p4_1":{"x":1211,"y":731,"w":382,"h":244,"offX":0,"offY":0,"sourceW":382,"sourceH":244},
+"p4_2":{"x":1,"y":787,"w":382,"h":244,"offX":0,"offY":0,"sourceW":382,"sourceH":244},
+"title":{"x":1211,"y":1,"w":695,"h":264,"offX":0,"offY":0,"sourceW":695,"sourceH":264}}}

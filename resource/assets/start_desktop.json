@@ -1,0 +1,11 @@
+{"file":"start_desktop.png","frames":{
+"btnMore":{"x":790,"y":194,"w":190,"h":190,"offX":0,"offY":0,"sourceW":190,"sourceH":190},
+"btnPlay":{"x":790,"y":1,"w":191,"h":191,"offX":0,"offY":0,"sourceW":191,"sourceH":191},
+"title":{"x":1,"y":590,"w":529,"h":183,"offX":0,"offY":0,"sourceW":529,"sourceH":183},
+"txt1":{"x":790,"y":386,"w":223,"h":160,"offX":0,"offY":0,"sourceW":223,"sourceH":160},
+"txt2":{"x":790,"y":548,"w":223,"h":160,"offX":0,"offY":0,"sourceW":223,"sourceH":160},
+"viewContent":{"x":1,"y":1,"w":787,"h":587,"offX":0,"offY":0,"sourceW":787,"sourceH":587},
+"musicbg":{"x":532,"y":590,"w":118,"h":118,"offX":0,"offY":0,"sourceW":118,"sourceH":118},
+"musicS1":{"x":983,"y":1,"w":18,"h":19,"offX":0,"offY":0,"sourceW":18,"sourceH":19},
+"musicS2":{"x":983,"y":22,"w":20,"h":7,"offX":0,"offY":0,"sourceW":20,"sourceH":7},
+"musicS3":{"x":1003,"y":1,"w":18,"h":19,"offX":0,"offY":0,"sourceW":18,"sourceH":19}}}

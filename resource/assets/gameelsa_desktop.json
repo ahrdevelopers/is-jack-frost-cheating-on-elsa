@@ -1,0 +1,16 @@
+{"file":"gameelsa_desktop.png","frames":{
+"peekHead1":{"x":649,"y":1657,"w":180,"h":326,"offX":0,"offY":0,"sourceW":180,"sourceH":326},
+"peekHead2":{"x":462,"y":1465,"w":185,"h":329,"offX":0,"offY":0,"sourceW":185,"sourceH":329},
+"angry1":{"x":629,"y":443,"w":261,"h":449,"offX":0,"offY":0,"sourceW":261,"sourceH":449},
+"angry2":{"x":868,"y":894,"w":141,"h":238,"offX":0,"offY":0,"sourceW":141,"sourceH":238},
+"angry3":{"x":462,"y":897,"w":404,"h":566,"offX":38,"offY":47,"sourceW":480,"sourceH":655},
+"body":{"x":1,"y":897,"w":459,"h":852,"offX":0,"offY":0,"sourceW":459,"sourceH":852},
+"elsaNoramlHead":{"x":831,"y":1657,"w":183,"h":304,"offX":0,"offY":0,"sourceW":183,"sourceH":304},
+"elsaNormalHand":{"x":1,"y":1751,"w":290,"h":136,"offX":0,"offY":0,"sourceW":290,"sourceH":136},
+"em1":{"x":946,"y":1,"w":22,"h":53,"offX":0,"offY":0,"sourceW":22,"sourceH":53},
+"em2":{"x":629,"y":1,"w":315,"h":440,"offX":0,"offY":0,"sourceW":315,"sourceH":440},
+"em3":{"x":448,"y":1796,"w":156,"h":129,"offX":0,"offY":0,"sourceW":156,"sourceH":129},
+"fire":{"x":1,"y":1,"w":626,"h":894,"offX":39,"offY":47,"sourceW":704,"sourceH":983},
+"normalHand1":{"x":868,"y":1134,"w":144,"h":213,"offX":0,"offY":0,"sourceW":144,"sourceH":213},
+"peakHand2":{"x":293,"y":1751,"w":153,"h":132,"offX":0,"offY":0,"sourceW":153,"sourceH":132},
+"peekHand1":{"x":649,"y":1465,"w":315,"h":190,"offX":0,"offY":0,"sourceW":315,"sourceH":190}}}

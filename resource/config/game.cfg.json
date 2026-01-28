@@ -1,0 +1,16 @@
+{
+    "entryPoint":"loading",
+    "resources":["loading_#platform#","start_#platform#", "transition_#platform#","unlock_#platform#","game_#platform#",  "dress_#platform#","choose_#platform#","show_#platform#"],
+    "resourceConfig":"resource/default.res.json",
+    "resourceRoot":"resource/",
+    "scenes":{
+        "loading":{"require":"loading_#platform#","class":"DressupwhoLoading"},
+        "start":{"require":"start_#platform#", "class":"StartScene"},
+        "unlock":{"require":"transition_#platform#,unlock_#platform#","class":"UnlockScreen"},
+        "story":{"require":"story_#platform#","class":"StoryScene"},
+        "game":{"require":"game_#platform#","class":"GameScene"},
+        "dress":{"require":"dress_#platform#", "class":"DressScene"},
+        "choose":{"require":"choose_#platform#","class":"Choose"},
+        "show":{"require":"show_#platform#","class":"ShowScene"}
+    }
+}

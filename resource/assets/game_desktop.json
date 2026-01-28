@@ -1,0 +1,17 @@
+{"file":"game_desktop.png","frames":{
+"txt_youdidit":{"x":1,"y":549,"w":550,"h":230,"offX":0,"offY":0,"sourceW":550,"sourceH":230},
+"alert":{"x":981,"y":1,"w":24,"h":78,"offX":0,"offY":0,"sourceW":24,"sourceH":78},
+"btnMore":{"x":755,"y":271,"w":175,"h":175,"offX":0,"offY":0,"sourceW":175,"sourceH":175},
+"btnNext":{"x":553,"y":317,"w":175,"h":175,"offX":0,"offY":0,"sourceW":175,"sourceH":175},
+"hand":{"x":890,"y":448,"w":103,"h":121,"offX":0,"offY":0,"sourceW":103,"sourceH":121},
+"n_bg":{"x":755,"y":1,"w":224,"h":268,"offX":0,"offY":0,"sourceW":224,"sourceH":268},
+"n_drink":{"x":932,"y":271,"w":85,"h":147,"offX":0,"offY":0,"sourceW":85,"sourceH":147},
+"n_eat":{"x":553,"y":494,"w":150,"h":139,"offX":0,"offY":0,"sourceW":150,"sourceH":139},
+"n_sleep":{"x":730,"y":448,"w":158,"h":153,"offX":0,"offY":0,"sourceW":158,"sourceH":153},
+"pbar":{"x":553,"y":677,"w":455,"h":37,"offX":0,"offY":0,"sourceW":455,"sourceH":37},
+"pbg":{"x":1,"y":781,"w":471,"h":54,"offX":0,"offY":0,"sourceW":471,"sourceH":54},
+"phone":{"x":553,"y":716,"w":83,"h":97,"offX":0,"offY":0,"sourceW":83,"sourceH":97},
+"pmask":{"x":553,"y":635,"w":458,"h":40,"offX":0,"offY":0,"sourceW":458,"sourceH":40},
+"txt":{"x":1,"y":1,"w":752,"h":314,"offX":0,"offY":0,"sourceW":752,"sourceH":314},
+"txt_oops":{"x":1,"y":317,"w":550,"h":230,"offX":0,"offY":0,"sourceW":550,"sourceH":230},
+"txt_press":{"x":705,"y":603,"w":224,"h":27,"offX":0,"offY":0,"sourceW":224,"sourceH":27}}}

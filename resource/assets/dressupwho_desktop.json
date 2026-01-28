@@ -1,0 +1,11 @@
+{"file":"dressupwho_desktop.png","frames":{
+"logo":{"x":658,"y":1,"w":290,"h":131,"offX":0,"offY":0,"sourceW":290,"sourceH":131},
+"pbar1":{"x":1,"y":816,"w":569,"h":59,"offX":0,"offY":0,"sourceW":569,"sourceH":59},
+"pbar2":{"x":1,"y":877,"w":557,"h":48,"offX":0,"offY":0,"sourceW":557,"sourceH":48},
+"title1":{"x":1,"y":298,"w":620,"h":257,"offX":0,"offY":0,"sourceW":620,"sourceH":257},
+"title2":{"x":950,"y":1,"w":71,"h":106,"offX":0,"offY":0,"sourceW":71,"sourceH":106},
+"title3":{"x":1,"y":557,"w":619,"h":257,"offX":0,"offY":0,"sourceW":619,"sourceH":257},
+"title4":{"x":1,"y":1,"w":655,"h":295,"offX":0,"offY":0,"sourceW":655,"sourceH":295},
+"btnPlay":{"x":623,"y":409,"w":299,"h":94,"offX":0,"offY":0,"sourceW":299,"sourceH":94},
+"light":{"x":658,"y":134,"w":238,"h":156,"offX":2,"offY":0,"sourceW":241,"sourceH":156},
+"lightMask":{"x":658,"y":292,"w":278,"h":115,"offX":0,"offY":0,"sourceW":278,"sourceH":115}}}

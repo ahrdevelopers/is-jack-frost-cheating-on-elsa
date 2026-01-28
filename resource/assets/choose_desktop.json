@@ -1,0 +1,10 @@
+{"file":"choose_desktop.png","frames":{
+"btnNext":{"x":1389,"y":639,"w":175,"h":175,"offX":0,"offY":0,"sourceW":175,"sourceH":175},
+"p1":{"x":1,"y":869,"w":395,"h":291,"offX":0,"offY":0,"sourceW":395,"sourceH":291},
+"p2":{"x":1212,"y":317,"w":389,"h":320,"offX":0,"offY":0,"sourceW":389,"sourceH":320},
+"p3":{"x":1603,"y":317,"w":379,"h":313,"offX":0,"offY":0,"sourceW":379,"sourceH":313},
+"p4":{"x":1603,"y":632,"w":393,"h":297,"offX":0,"offY":0,"sourceW":393,"sourceH":297},
+"sign":{"x":1212,"y":816,"w":88,"h":88,"offX":0,"offY":0,"sourceW":88,"sourceH":88},
+"txt":{"x":1212,"y":1,"w":752,"h":314,"offX":0,"offY":0,"sourceW":752,"sourceH":314},
+"bg":{"x":1,"y":1,"w":1209,"h":866,"offX":0,"offY":0,"sourceW":1210,"sourceH":866},
+"btnMore":{"x":1212,"y":639,"w":175,"h":175,"offX":0,"offY":0,"sourceW":175,"sourceH":175}}}
